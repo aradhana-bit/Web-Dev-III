@@ -12,7 +12,7 @@
 
 <img src="https://img.shields.io/badge/WEB%20DEVELOPMENT-EA580C?style=for-the-badge" alt="Web-Dev-III theme" />
 
-[Repository](https://github.com/aradhana-bit/Web-Dev-III) · [GitHub Profile](https://github.com/aradhana-bit)
+**[Live lecture index](https://web-dev-iii-841i.onrender.com)** · [Repository](https://github.com/aradhana-bit/Web-Dev-III) · [GitHub Profile](https://github.com/aradhana-bit)
 
 </div>
 
