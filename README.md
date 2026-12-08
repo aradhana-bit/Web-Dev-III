@@ -1,17 +1,14 @@
-# Web Development – III
+<div align="center">
 
-<p align="center">
-  A journey through modern web technologies, practical coding, and full-stack development.
-</p>
+# Web Development III
 
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-</p>
+**Lecture-wise notes, practical implementations, and experiments across frontend and backend web development.**
+
+<img src="https://img.shields.io/badge/ARADHANA%20%7C%20PROJECT-98334A?style=for-the-badge" alt="Aradhana project" />
+
+[Repository](https://github.com/aradhana-bit/Web-Dev-III) · [GitHub Profile](https://github.com/aradhana-bit)
+
+</div>
 
 ---
 
@@ -23,7 +20,7 @@ This repository is a collection of lecture-wise materials, practical implementat
 
 It documents my journey of exploring web technologies, understanding development concepts, and transforming theoretical knowledge into practical applications.
 
-## 📂 What's Inside?
+##  What's Inside?
 
 | Content | Description |
 |---|---|
@@ -33,7 +30,7 @@ It documents my journey of exploring web technologies, understanding development
 | Backend Development | Node.js and Express.js |
 | Database Operations | MongoDB fundamentals and implementations |
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Technology | Area |
 |---|---|
@@ -44,7 +41,7 @@ It documents my journey of exploring web technologies, understanding development
 | Express.js | Server-side Framework |
 | MongoDB | Database |
 
-## 🎯 Learning Objectives
+##  Learning Objectives
 
 - Build a strong foundation in web development.
 - Understand frontend and backend technologies.
@@ -52,7 +49,7 @@ It documents my journey of exploring web technologies, understanding development
 - Explore APIs, server-side logic, and database operations.
 - Improve through consistent coding and experimentation.
 
-## 📌 Repository Structure
+##  Repository Structure
 
 ```text
 Web-Dev-III/
@@ -78,7 +75,7 @@ Web-Dev-III/
 
 *Lecture folders contain the corresponding source code and practical work.*
 
-## 🌱 Learning Philosophy
+##  Learning Philosophy
 
 > Learn by doing. Experiment with ideas. Build with purpose. Improve every day.
 
