@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="README-BANNER.svg" alt="Web-Dev-III — Building ideas into reality" width="100%" />
+
+</div>
+
+<div align="center">
+
 # Web Development III
 
 **Lecture-wise notes, practical implementations, and experiments across frontend and backend web development.**
